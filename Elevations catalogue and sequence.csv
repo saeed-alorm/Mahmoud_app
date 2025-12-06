@@ -1,0 +1,102 @@
+﻿id,version_id,code,display_name,management_name,sequence_order,is_active
+1,v1.0.0,E1,E1,E1,1,true
+2,v1.0.0,E4,E4,E4,2,true
+3,v1.0.0,E3,E3,E3,3,true
+4,v1.0.0,Columns,Columns,Columns,4,true
+5,v1.0.0,E1,E1,E1,5,true
+6,v1.0.0,E4,E4,E4,6,true
+7,v1.0.0,E3,E3,E3,7,true
+8,v1.0.0,E1 prime,E1 prime,E1 prime,8,true
+9,v1.0.0,Columns,Columns,Columns,9,true
+10,v1.0.0,U,U,U,10,true
+11,v1.0.0,E1,E1,E1,11,true
+12,v1.0.0,E4,E4,E4,12,true
+13,v1.0.0,E3,E3,E3,13,true
+14,v1.0.0,E2,E2,E2,14,true
+15,v1.0.0,E1 prime,E1 prime,E1 prime,15,true
+16,v1.0.0,Columns,Columns,Columns,16,true
+17,v1.0.0,E1,E1,E1,17,true
+18,v1.0.0,E4,E4,E4,18,true
+19,v1.0.0,E3,E3,E3,19,true
+20,v1.0.0,E2,E2,E2,20,true
+21,v1.0.0,E1 prime,E1 prime,E1 prime,21,true
+22,v1.0.0,E1,E1,E1,22,true
+23,v1.0.0,E4,E4,E4,23,true
+24,v1.0.0,E3,E3,E3,24,true
+25,v1.0.0,E2,E2,E2,25,true
+26,v1.0.0,E1 prime,E1 prime,E1 prime,26,true
+27,v1.0.0,E1,E1,E1,27,true
+28,v1.0.0,E4,E4,E4,28,true
+29,v1.0.0,E3,E3,E3,29,true
+30,v1.0.0,E1 prime,E1 prime,E1 prime,30,true
+31,v1.0.0,E1,E1,E1,31,true
+32,v1.0.0,E4,E4,E4,32,true
+33,v1.0.0,E1 prime,E1 prime,E1 prime,33,true
+34,v1.0.0,U,U,U,34,true
+35,v1.0.0,Columns,Columns,Columns,35,true
+36,v1.0.0,U,U,U,36,true
+37,v1.0.0,Columns,Columns,Columns,37,true
+38,v1.0.0,U,U,U,38,true
+39,v1.0.0,Columns,Columns,Columns,39,true
+40,v1.0.0,Columns,Columns,Columns,40,true
+41,v1.0.0,E1,E1,E1,41,true
+42,v1.0.0,E4,E4,E4,42,true
+43,v1.0.0,E2,E2,E2,43,true
+44,v1.0.0,U,U,U,44,true
+45,v1.0.0,E1,E1,E1,45,true
+46,v1.0.0,E4,E4,E4,46,true
+47,v1.0.0,E1 prime,E1 prime,E1 prime,47,true
+48,v1.0.0,E1,E1,E1,48,true
+49,v1.0.0,E4,E4,E4,49,true
+50,v1.0.0,E3,E3,E3,50,true
+51,v1.0.0,E1 prime,E1 prime,E1 prime,51,true
+52,v1.0.0,E1,E1,E1,52,true
+53,v1.0.0,E4,E4,E4,53,true
+54,v1.0.0,E3,E3,E3,54,true
+55,v1.0.0,E1 prime,E1 prime,E1 prime,55,true
+56,v1.0.0,E1,E1,E1,56,true
+57,v1.0.0,E4,E4,E4,57,true
+58,v1.0.0,E3,E3,E3,58,true
+59,v1.0.0,E1 prime,E1 prime,E1 prime,59,true
+60,v1.0.0,Columns,Columns,Columns,60,true
+61,v1.0.0,U,U,U,61,true
+62,v1.0.0,E1,E1,E1,62,true
+63,v1.0.0,E4,E4,E4,63,true
+64,v1.0.0,E3,E3,E3,64,true
+65,v1.0.0,E2,E2,E2,65,true
+66,v1.0.0,E1 prime,E1 prime,E1 prime,66,true
+67,v1.0.0,E1,E1,E1,67,true
+68,v1.0.0,E4,E4,E4,68,true
+69,v1.0.0,E3,E3,E3,69,true
+70,v1.0.0,E2,E2,E2,70,true
+71,v1.0.0,E1 prime,E1 prime,E1 prime,71,true
+72,v1.0.0,E1,E1,E1,72,true
+73,v1.0.0,E4,E4,E4,73,true
+74,v1.0.0,E2,E2,E2,74,true
+75,v1.0.0,E1 prime,E1 prime,E1 prime,75,true
+76,v1.0.0,E1,E1,E1,76,true
+77,v1.0.0,E4,E4,E4,77,true
+78,v1.0.0,E2,E2,E2,78,true
+79,v1.0.0,E1 prime,E1 prime,E1 prime,79,true
+80,v1.0.0,U,U,U,80,true
+81,v1.0.0,E1,E1,E1,81,true
+82,v1.0.0,E4,E4,E4,82,true
+83,v1.0.0,E2,E2,E2,83,true
+84,v1.0.0,E1 prime,E1 prime,E1 prime,84,true
+85,v1.0.0,E1,E1,E1,85,true
+86,v1.0.0,E4,E4,E4,86,true
+87,v1.0.0,E1 prime,E1 prime,E1 prime,87,true
+88,v1.0.0,E4,E4,E4,88,true
+89,v1.0.0,Columns,Columns,Columns,89,true
+90,v1.0.0,U,U,U,90,true
+91,v1.0.0,Columns,Columns,Columns,91,true
+92,v1.0.0,U,U,U,92,true
+93,v1.0.0,Columns,Columns,Columns,93,true
+94,v1.0.0,U,U,U,94,true
+95,v1.0.0,Columns,Columns,Columns,95,true
+96,v1.0.0,Columns,Columns,Columns,96,true
+97,v1.0.0,U,U,U,97,true
+98,v1.0.0,Columns,Columns,Columns,98,true
+99,v1.0.0,Columns,Columns,Columns,99,true
+100,v1.0.0,E2,E2,E2,9999,true
+101,v1.0.0,U,U,U,9999,true
